@@ -1,0 +1,278 @@
+
+[2025-11-15 15:29:39.065935+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 15:29:39.077648+00:00] APP_CONNECT ERROR
+Error Type: AssertionError
+Error Message: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\GRIFFIN\Desktop\final defence\project\project_implementation\fitness_social_platform\apps\fitness\views.py", line 875, in app_connect
+    result = fitbit_connect(request)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 492, in dispatch
+    request = self.initialize_request(request, *args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 391, in initialize_request
+    return Request(
+        request,
+    ...<3 lines>...
+        parser_context=parser_context
+    )
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\request.py", line 154, in __init__
+    assert isinstance(request, HttpRequest), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+====================================================================================================
+
+[2025-11-15 15:35:17.508548+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 15:35:17.512624+00:00] APP_CONNECT ERROR
+Error Type: UnicodeEncodeError
+Error Message: 'charmap' codec can't encode character '\u2192' in position 0: character maps to <undefined>
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\GRIFFIN\Desktop\final defence\project\project_implementation\fitness_social_platform\apps\fitness\views.py", line 884, in app_connect
+    print("→ Calling fitbit_connect_logic...", flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\colorama\ansitowin32.py", line 47, in write
+    self.__convertor.write(text)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\colorama\ansitowin32.py", line 177, in write
+    self.write_and_convert(text)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\colorama\ansitowin32.py", line 205, in write_and_convert
+    self.write_plain_text(text, cursor, len(text))
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\colorama\ansitowin32.py", line 210, in write_plain_text
+    self.wrapped.write(text[start:end])
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 0: character maps to <undefined>
+
+====================================================================================================
+
+[2025-11-15 15:40:00.198390+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 15:40:00.199311+00:00] FITBIT_CONNECT CALLED
+User: tareq901
+
+[2025-11-15 15:42:17.734745+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 15:42:17.736953+00:00] FITBIT_CONNECT CALLED
+User: tareq901
+
+[2025-11-15 15:42:46.599096+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 15:43:11.271357+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 15:47:26.602664+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 15:47:26.603486+00:00] FITBIT_CONNECT CALLED
+User: tareq901
+
+[2025-11-15 15:47:57.601022+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 15:51:06.107503+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 15:54:18.963400+00:00] APP_SYNC CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 15:54:18.966291+00:00] APP_SYNC ERROR
+Error Type: AssertionError
+Error Message: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\GRIFFIN\Desktop\final defence\project\project_implementation\fitness_social_platform\apps\fitness\views.py", line 1020, in app_sync
+    result = strava_sync(request)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 492, in dispatch
+    request = self.initialize_request(request, *args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 391, in initialize_request
+    return Request(
+        request,
+    ...<3 lines>...
+        parser_context=parser_context
+    )
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\request.py", line 154, in __init__
+    assert isinstance(request, HttpRequest), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+====================================================================================================
+
+[2025-11-15 15:57:07.271335+00:00] APP_SYNC CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 16:04:10.846945+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:04:10.847708+00:00] FITBIT_CONNECT CALLED
+User: tareq901
+
+[2025-11-15 16:04:20.498776+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:04:20.503399+00:00] APP_SYNC ERROR
+Error Type: AssertionError
+Error Message: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\GRIFFIN\Desktop\final defence\project\project_implementation\fitness_social_platform\apps\fitness\views.py", line 1033, in app_sync
+    result = fitbit_sync(request)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 492, in dispatch
+    request = self.initialize_request(request, *args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 391, in initialize_request
+    return Request(
+        request,
+    ...<3 lines>...
+        parser_context=parser_context
+    )
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\request.py", line 154, in __init__
+    assert isinstance(request, HttpRequest), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+====================================================================================================
+
+[2025-11-15 16:05:21.519841+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:05:21.525641+00:00] APP_SYNC ERROR
+Error Type: AssertionError
+Error Message: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\GRIFFIN\Desktop\final defence\project\project_implementation\fitness_social_platform\apps\fitness\views.py", line 1033, in app_sync
+    result = fitbit_sync(request)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 492, in dispatch
+    request = self.initialize_request(request, *args, **kwargs)
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\views.py", line 391, in initialize_request
+    return Request(
+        request,
+    ...<3 lines>...
+        parser_context=parser_context
+    )
+  File "C:\Users\GRIFFIN\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\request.py", line 154, in __init__
+    assert isinstance(request, HttpRequest), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The `request` argument must be an instance of `django.http.HttpRequest`, not `rest_framework.request.Request`.
+
+====================================================================================================
+
+[2025-11-15 16:07:16.390585+00:00] APP_SYNC CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 16:07:22.056728+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:12:47.113933+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:13:06.940221+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:15:49.016318+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:15:49.017371+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:16:08.855407+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:16:08.857567+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:17:21.061747+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:17:21.063552+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:19:57.240883+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:19:57.241860+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:21:35.213167+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:21:35.214451+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:25:57.787485+00:00] APP_SYNC CALLED - app_name: strava
+User: tareq901
+
+[2025-11-15 16:26:03.681981+00:00] APP_SYNC CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:26:03.683063+00:00] FITBIT_SYNC_LOGIC CALLED
+User: tareq901
+
+[2025-11-15 16:47:03.551280+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: tareq901
+
+[2025-11-15 16:47:03.554150+00:00] FITBIT_CONNECT CALLED
+User: tareq901
+
+[2025-11-15 16:48:12.043147+00:00] APP_CONNECT CALLED - app_name: google_fit
+User: tareq901
+
+[2025-11-15 16:48:15.168126+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-16 05:27:15.528260+00:00] APP_CONNECT CALLED - app_name: strava
+User: tareq901
+
+[2025-11-16 05:27:34.688844+00:00] APP_SYNC CALLED - app_name: strava
+User: tareq901
+
+[2025-11-20 04:01:53.996952+00:00] APP_CONNECT CALLED - app_name: strava
+User: admin
+
+[2025-11-20 04:02:08.501476+00:00] APP_CONNECT CALLED - app_name: strava
+User: admin
+
+[2025-11-22 06:50:45.268462+00:00] APP_CONNECT CALLED - app_name: strava
+User: admin
+
+[2025-11-22 06:50:56.529977+00:00] APP_CONNECT CALLED - app_name: fitbit
+User: admin
+
+[2025-11-22 06:50:56.532155+00:00] FITBIT_CONNECT CALLED
+User: admin
